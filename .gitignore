@@ -1,0 +1,12 @@
+# Ignore all contents inside these directories
+aligned_reads/*
+data/*
+results/*
+supporting_files/*
+
+# But keep the .gitkeep file so the folder exists in Git
+!aligned_reads/.gitkeep
+!data/.gitkeep
+!results/.gitkeep
+!supporting_files/.gitkeep
+
